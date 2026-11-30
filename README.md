@@ -1,7 +1,7 @@
 
 <!-- ANIMATED INTRO -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=24&duration=3500&pause=1800&color=AAAAAA&center=true&vCenter=true&width=600&height=50&lines=Ayah+Atheel;UI+Designer;Designing+digital+experiences." />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=300&size=25&duration=4000&pause=2000&color=999999&center=true&vCenter=true&width=600&height=55&lines=Ayah+Atheel;UI+Designer;Digital+Experiences+%26+Visual+Design" />
 </p>
 
 <p align="center">
@@ -10,43 +10,30 @@
 
 ---
 
-### About
+### PROFILE
 
-I'm a UI designer interested in creating thoughtful digital experiences through clean interfaces, visual consistency, and attention to detail.
+A UI designer interested in visual systems, thoughtful interfaces, and the details that make digital products feel intuitive.
 
-- Focused on UI design and visual design.
-- Interested in design systems and digital products.
-- Based in Baghdad, Iraq.
+Based in Baghdad, Iraq.
 
-### Tools & Software
+### DESIGN TOOLKIT
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=figma,ps,ai,xd,notion,miro,canva,blender" />
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai,notion,miro,canva" />
 </p>
 
-### Design Skills
-
-`UI Design` · `UX Design` · `Wireframing` · `Prototyping` · `Design Systems` · `Responsive Design` · `Visual Design` · `User Research`
-
----
-
-### GitHub Activity
+### GITHUB HISTORY
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ayahatheel&show_icons=true&hide_border=true&theme=transparent&title_color=FFFFFF&text_color=999999&icon_color=AAAAAA&rank_icon=github" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayahatheel&layout=compact&hide_border=true&theme=transparent&title_color=FFFFFF&text_color=999999" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ayahatheel&show_icons=false&hide_border=true&theme=transparent&title_color=FFFFFF&text_color=999999&hide=stars,commits,prs,issues,contribs" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=ayahatheel&theme=transparent&hide_border=true&ring=AAAAAA&fire=AAAAAA&currStreakLabel=AAAAAA" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ayahatheel&style=flat&color=808080&label=PROFILE+VIEWS" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayahatheel&layout=compact&hide_border=true&theme=transparent&title_color=FFFFFF&text_color=999999&langs_count=6" />
 </p>
 
 ---
 
 <p align="center">
-  <sub>Design with intention. Keep it simple.</sub>
+  <sub>AYAH ATHEEL · UI DESIGN · 2026</sub>
 </p>
