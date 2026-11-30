@@ -1,36 +1,52 @@
 
-  
+<!-- ANIMATED INTRO -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=24&duration=3500&pause=1800&color=AAAAAA&center=true&vCenter=true&width=600&height=50&lines=Ayah+Atheel;UI+Designer;Designing+digital+experiences." />
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Courier+New&weight=600&size=28&duration=3000&pause=1500&color=00FF00&background=282C34&center=true&vCenter=true&width=500&height=60&lines=Hello%2C+I'm+Ayah+Atheel!;I'm+a+Passionate+Developer;Welcome+to+my+GitHub+Profile!)](https://git.io/typing-svg)
+<p align="center">
+  UI Designer · Digital Products · Visual Design
+</p>
 
+---
 
-![Currently Learning](https://img.shields.io/badge/Currently%20Learning-Next.js-00FF00?style=for-the-badge&logo=next.js)
-![Building](https://img.shields.io/badge/Entrepreneur%20Mode-On-00FF00?style=for-the-badge)
+### About
 
+I'm a UI designer interested in creating thoughtful digital experiences through clean interfaces, visual consistency, and attention to detail.
 
+- Focused on UI design and visual design.
+- Interested in design systems and digital products.
+- Based in Baghdad, Iraq.
 
-<!--
-[![HitCount](https://hits.dwyl.com/ayahatheel/ayahatheel.svg?style=flat-square&show=unique)](http://hits.dwyl.com/ayahatheel/ayahatheel)
+### Tools & Software
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai,xd,notion,miro,canva,blender" />
+</p>
 
+### Design Skills
 
+`UI Design` · `UX Design` · `Wireframing` · `Prototyping` · `Design Systems` · `Responsive Design` · `Visual Design` · `User Research`
 
-**ayahatheel/ayahatheel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-Hhv
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### GitHub Activity
 
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ayahatheel&show_icons=true&hide_border=true&theme=transparent&title_color=FFFFFF&text_color=999999&icon_color=AAAAAA&rank_icon=github" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayahatheel&layout=compact&hide_border=true&theme=transparent&title_color=FFFFFF&text_color=999999" />
+</p>
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=ayahatheel&theme=hacker&border_radius=12.5)](https://git.io/streak-stats)
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=ayahatheel&theme=transparent&hide_border=true&ring=AAAAAA&fire=AAAAAA&currStreakLabel=AAAAAA" />
+</p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ayahatheel&style=flat&color=808080&label=PROFILE+VIEWS" />
+</p>
 
-![Summary Card](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ayahatheel&theme=github_dark)
+---
+
+<p align="center">
+  <sub>Design with intention. Keep it simple.</sub>
+</p>
